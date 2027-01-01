@@ -7,7 +7,7 @@ using MelonLoader;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-[assembly: MelonInfo(typeof(BetterCustomAlbums.Main), "BetterCustomAlbums", "1.0.0", "asakiyuki")]
+[assembly: MelonInfo(typeof(BetterCustomAlbums.Main), "BetterCustomAlbums", "1.0.1", "asakiyuki")]
 [assembly: MelonGame("PeroPeroGames", "MuseDash")]
 [assembly: MelonAdditionalDependencies("CustomAlbums")]
 

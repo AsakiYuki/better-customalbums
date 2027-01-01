@@ -20,6 +20,14 @@ internal static class HotReload
 
     public static void Start(HarmonyLib.Harmony harmony, MelonLogger.Instance log, string folder)
     {
+        // 4.2.1 kept the names used below but changed what the delete queue takes, so the names alone prove nothing.
+        var version = typeof(AlbumManager).Assembly.GetName().Version;
+        if (version != new Version(4, 2, 0, 0))
+        {
+            log.Warning($"CustomAlbums {version} found: its own hot reload stays in use, because this mod only knows 4.2.0.");
+            return;
+        }
+
         var manager = AccessTools.TypeByName("CustomAlbums.Managers.HotReloadManager");
         var startWatcher = AccessTools.Method(manager, "OnLateInitializeMelon");
         var getByUid = AccessTools.Method(typeof(AlbumManager), "GetByUid");
@@ -30,7 +38,7 @@ internal static class HotReload
             || AccessTools.Field(typeof(AlbumManager), "UidHistory")?.GetValue(null) is not Dictionary<string, int> history
             || AccessTools.Field(typeof(PackManager), "Packs")?.GetValue(null) is not List<Pack> packs)
         {
-            log.Error("This CustomAlbums version is not supported (written for 4.2.0); hot reload is left as it was.");
+            log.Error("This CustomAlbums 4.2.0 is not the expected one; hot reload is left as it was.");
             return;
         }
 

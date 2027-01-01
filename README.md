@@ -70,8 +70,8 @@ CustomAlbums 4.2.0 can already add charts to a running game, but it often fails:
 This mod fixes the first with a patch. For the second, it checks the folder once a second and loads a chart only when the
 file is complete.
 
-It relies on internals of CustomAlbums. With a version it does not know, it writes an error to the log and leaves hot
-reload as it was.
+It relies on internals of CustomAlbums 4.2.0. Newer versions fixed the first problem and work differently inside, so with
+them this mod leaves hot reload to CustomAlbums and only adds the chart browser. That combination is not tested.
 
 ## Known limits
 

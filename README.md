@@ -15,7 +15,7 @@ CustomAlbums:
 
 You need Muse Dash with MelonLoader 0.6.1 and **CustomAlbums 4.2.0**.
 
-1. [Build](#build) `BetterCustomAlbums.dll`.
+1. Download `BetterCustomAlbums.dll` from [Releases](https://github.com/AsakiYuki/better-customalbums/releases), or [build](#build) it.
 2. Put it in the game's `Mods` folder, next to `CustomAlbums.dll`.
 
 ## Use

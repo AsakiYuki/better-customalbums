@@ -81,3 +81,7 @@ Tested on Linux with Proton only.
 
 CustomAlbums is made by Two Fellas. Charts come from the Muse Dash Modding Community at mdmc.moe. This project is not
 affiliated with either of them, or with PeroPeroGames.
+
+## License
+
+[MIT](LICENSE)
